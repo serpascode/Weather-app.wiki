@@ -1,1 +1,0 @@
-![](![weather_app](https://user-images.githubusercontent.com/38842026/76914470-d36df700-6890-11ea-9492-b033830fb36d.png))
